@@ -1,19 +1,6 @@
-#!/usr/bin/env python
-# coding: utf-8
-
-# In[1]:
-
-
 import os
 
-
-# In[2]:
-
-
 select_type=int(input('Select platform type of Input:: \n 1=>"Affymetrix"\n 2=>Illumina\n'))
-
-
-# In[5]:
 
 
 if ((select_type==1)|(select_type==2)):
@@ -43,10 +30,3 @@ if ((select_type==1)|(select_type==2)):
 
 else:
     print('Select Either option 1 or 2')
-
-
-# In[ ]:
-
-
-
-
